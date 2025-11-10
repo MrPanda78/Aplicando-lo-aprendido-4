@@ -1,0 +1,24 @@
+{
+  "name": "aplicando-lo-aprendido-4---prueba",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrPanda78/Aplicando-lo-aprendido-4---Prueba.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MrPanda78/Aplicando-lo-aprendido-4---Prueba/issues"
+  },
+  "homepage": "https://github.com/MrPanda78/Aplicando-lo-aprendido-4---Prueba#readme",
+  "description": "",
+  "dependencies": {
+    "dayjs": "^1.11.19",
+    "prompt-sync": "^4.2.0"
+  }
+}
